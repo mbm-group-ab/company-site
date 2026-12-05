@@ -136,15 +136,15 @@
     "icon": "all-projects/lahze/logo.png",
     "logo": "all-projects/lahze/logo.png",
     "category": "Live TV from open channels, on the phone and on Samsung TVs",
-    "description": "Lahze lists thousands of open live channels, Iranian channels first, checks every night which ones still work, and plays them on the phone or in its own Samsung Frame TV app paired with the phone.",
+    "description": "Lahze lists thousands of open live channels, Iranian channels first, checks every night which ones still work, and plays them on the phone or in its own Samsung Frame TV app paired with the phone. A TV interface update adds a fixed menu, explicit channel filters and clearer remote navigation.",
     "i18n": {
       "sv": {
         "category": "Live-tv från öppna kanaler, i mobilen och på Samsung-tv",
-        "description": "Lahze listar tusentals öppna livekanaler, iranska först, kontrollerar varje natt vilka som fungerar och spelar dem i mobilen eller i sin egen app för Samsung Frame-tv, parad med telefonen."
+        "description": "Lahze listar tusentals öppna livekanaler, iranska först, kontrollerar varje natt vilka som fungerar och spelar dem i mobilen eller i sin egen app för Samsung Frame-tv, parad med telefonen. En uppdatering av tv-gränssnittet ger en fast meny, tydliga kanalfilter och enklare navigering med fjärrkontrollen."
       },
       "fa": {
         "category": "تلویزیون زنده از کانال‌های آزاد، روی گوشی و تلویزیون سامسونگ",
-        "description": "لحظه هزاران کانال زندهٔ آزاد را فهرست می‌کند، اول کانال‌های ایرانی، هر شب بررسی می‌کند کدام‌ها کار می‌کنند و آن‌ها را روی گوشی یا در اپ اختصاصی‌اش روی تلویزیون سامسونگ فریم پخش می‌کند."
+        "description": "لحظه هزاران کانال زندهٔ آزاد را فهرست می‌کند، اول کانال‌های ایرانی، هر شب بررسی می‌کند کدام‌ها کار می‌کنند و آن‌ها را روی گوشی یا در اپ اختصاصی‌اش روی تلویزیون سامسونگ فریم پخش می‌کند. به‌روزرسانی رابط تلویزیون، منوی ثابت، انتخاب روشن فیلتر کانال‌ها و حرکت ساده‌تر با ریموت را اضافه می‌کند."
       }
     },
     "url": "",
