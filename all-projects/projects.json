@@ -529,15 +529,15 @@
     "icon": "all-projects/mbm-tags/logo.png",
     "logo": "all-projects/mbm-tags/logo.png",
     "category": "QR and NFC lost-and-found tags, starting with child safety tags",
-    "description": "Put a tag on a backpack, a key ring or a child's jacket. Whoever finds it scans the tag, sees only what you chose to show and can send you a found report with their location, without ever seeing your number.",
+    "description": "Put a tag on a backpack, a child's jacket or your own key ring. Whoever scans it sees only what you chose to show: a name, languages, medical information for an emergency, phone or WhatsApp. Keep your number hidden and they can still call you from the page or send a found report with their location.",
     "i18n": {
       "sv": {
         "category": "QR- och NFC-taggar för hittegods, först trygghetstaggar för barn",
-        "description": "Sätt en tagg på en ryggsäck, en nyckelring eller ett barns jacka. Den som hittar den skannar taggen, ser bara det du valt att visa och kan skicka ett hittat-meddelande med sin plats, utan att någonsin se ditt nummer."
+        "description": "Sätt en tagg på en ryggsäck, ett barns jacka eller din egen nyckelring. Den som skannar den ser bara det du valt att visa: namn, språk, medicinsk information för nödlägen, telefon eller WhatsApp. Håll numret dolt så kan de ändå ringa dig från sidan eller skicka ett hittat-meddelande med sin plats."
       },
       "fa": {
         "category": "برچسب‌های QR و NFC برای اشیای گمشده، اول برچسب ایمنی کودک",
-        "description": "برچسب را روی کوله، جاکلیدی یا کاپشن بچه بزنید. هر کس پیدایش کند برچسب را اسکن می‌کند، فقط چیزی را می‌بیند که شما خواسته‌اید و می‌تواند با موقعیتش خبر پیدا شدن بفرستد، بی‌آنکه شمارهٔ شما را ببیند."
+        "description": "برچسب را روی کوله، کاپشن بچه یا جاکلیدی خودتان بزنید. هر کس اسکنش کند فقط چیزی را می‌بیند که شما خواسته‌اید: نام، زبان‌ها، اطلاعات پزشکی برای مواقع اضطراری، تلفن یا واتساپ. اگر شماره را پنهان کنید، باز هم می‌تواند از همان صفحه با شما تماس بگیرد یا با موقعیتش خبر پیدا شدن بفرستد."
       }
     },
     "url": "",
