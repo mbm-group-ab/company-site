@@ -67,16 +67,16 @@
     "directory": "dordada-one",
     "icon": "all-projects/dordada-one/logo.png",
     "logo": "all-projects/dordada-one/logo.png",
-    "category": "One app for the whole family: music, kids, live TV, home, notes, speech",
-    "description": "Dordada One brings MBM's services into a single mobile app with one sign-in. Each part can also ship as its own app: Dorsa for kids, Lahze for live TV, Khoneh for the smart home, Daftar for notes, Goya for speech and text, Nava for music and Pishe for jobs. Its home also opens Chapar, MBM's private messenger, and Pishbini, a prediction game with points that have no money value; the account page shows credits and invite codes.",
+    "category": "One app for the whole family: music, kids, live TV, home, notes",
+    "description": "Dordada One brings MBM's services into a single mobile app with one sign-in. Each part can also ship as its own app: Dorsa for kids, Lahze for live TV, Khoneh for the smart home, Daftar for notes, Nava for music and Pishe for jobs. Its home also opens Chapar, MBM's private messenger, and Pishbini, a prediction game with points that have no money value; the account page shows credits and invite codes.",
     "i18n": {
       "sv": {
-        "category": "En app för hela familjen: musik, barn, live-tv, hem, anteckningar, tal",
-        "description": "Dordada One samlar MBM:s tjänster i en enda mobilapp med en inloggning. Varje del kan också släppas som egen app: Dorsa för barn, Lahze för live-tv, Khoneh för smarta hemmet, Daftar för anteckningar, Goya för tal och text, Nava för musik och Pishe för jobb. Startsidan öppnar också Chapar, MBM:s privata budbärare, och Pishbini, ett tippningsspel med poäng utan penningvärde; kontosidan visar krediter och inbjudningskoder."
+        "category": "En app för hela familjen: musik, barn, live-tv, hem, anteckningar",
+        "description": "Dordada One samlar MBM:s tjänster i en enda mobilapp med en inloggning. Varje del kan också släppas som egen app: Dorsa för barn, Lahze för live-tv, Khoneh för smarta hemmet, Daftar för anteckningar, Nava för musik och Pishe för jobb. Startsidan öppnar också Chapar, MBM:s privata budbärare, och Pishbini, ett tippningsspel med poäng utan penningvärde; kontosidan visar krediter och inbjudningskoder."
       },
       "fa": {
-        "category": "یک اپ برای همهٔ خانواده: موسیقی، کودک، تلویزیون زنده، خانه، یادداشت، گفتار",
-        "description": "دردادا وان سرویس‌های MBM را با یک ورود در یک اپ موبایل جمع می‌کند. هر بخش می‌تواند اپ جداگانهٔ خودش هم باشد: درسا برای کودکان، لحظه برای تلویزیون زنده، خونه برای خانهٔ هوشمند، دفتر برای یادداشت، گویا برای گفتار و متن، نوا برای موسیقی و پیشه برای کار. از صفحهٔ اصلی آن چاپار، پیام‌رسان خصوصی MBM، و پیش‌بینی، بازی حدس نتیجه با امتیازهایی بدون ارزش پولی، هم باز می‌شوند؛ صفحهٔ حساب اعتبار و کد دعوت را نشان می‌دهد."
+        "category": "یک اپ برای همهٔ خانواده: موسیقی، کودک، تلویزیون زنده، خانه، یادداشت",
+        "description": "دردادا وان سرویس‌های MBM را با یک ورود در یک اپ موبایل جمع می‌کند. هر بخش می‌تواند اپ جداگانهٔ خودش هم باشد: درسا برای کودکان، لحظه برای تلویزیون زنده، خونه برای خانهٔ هوشمند، دفتر برای یادداشت، نوا برای موسیقی و پیشه برای کار. از صفحهٔ اصلی آن چاپار، پیام‌رسان خصوصی MBM، و پیش‌بینی، بازی حدس نتیجه با امتیازهایی بدون ارزش پولی، هم باز می‌شوند؛ صفحهٔ حساب اعتبار و کد دعوت را نشان می‌دهد."
       }
     },
     "url": "",
@@ -193,41 +193,6 @@
       "integrations": [
         "Samsung SmartThings (OAuth)",
         "Tuya"
-      ],
-      "mobile": [
-        "Flutter"
-      ]
-    }
-  },
-  {
-    "name": "Goya",
-    "directory": "goya",
-    "icon": "all-projects/goya/logo.png",
-    "logo": "all-projects/goya/logo.png",
-    "category": "Speech, pictures and text: transcribe, subtitle, read aloud",
-    "description": "Goya turns video and audio into text and subtitles, reads text out of pictures and speaks text aloud, with an editor where AI fixes spelling and translates. Recordings stay on our own servers.",
-    "i18n": {
-      "sv": {
-        "category": "Tal, bilder och text: transkribera, texta, läsa upp",
-        "description": "Goya gör video och ljud till text och undertexter, läser text ur bilder och läser upp text, med en editor där AI rättar stavning och översätter. Inspelningarna stannar på våra egna servrar."
-      },
-      "fa": {
-        "category": "گفتار، تصویر و متن: تبدیل صدا به متن، زیرنویس، خواندن با صدا",
-        "description": "گویا ویدیو و صدا را به متن و زیرنویس تبدیل می‌کند، متن را از عکس می‌خواند و متن را با صدا می‌خواند، با ویرایشگری که هوش مصنوعی در آن غلط‌ها را درست و ترجمه می‌کند. فایل‌ها روی سرورهای خودمان می‌مانند."
-      }
-    },
-    "url": "",
-    "status": "beta",
-    "technologies": {
-      "backend": [
-        "Python",
-        "FastAPI",
-        "SQLite"
-      ],
-      "ai": [
-        "Whisper (local)",
-        "Piper TTS",
-        "MBM AI"
       ],
       "mobile": [
         "Flutter"
