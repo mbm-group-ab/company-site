@@ -19,7 +19,7 @@
     <main class="container" style="max-width:760px;padding:48px 16px;line-height:1.65">
       <p><a href="/">&larr; MBM Software Development</a></p>
       <h1>Privacy policy</h1>
-      <p><em>Last updated: 14 November 2026</em></p>
+      <p><em>Last updated: 29 December 2026</em></p>
       <p>MBM Software Development ("MBM", "we") runs mbm-group.se and its subdomains, the MBM Account sign-in service
       (account.mbm-group.se) and a small set of apps and bots built by us (for example Pishe (job-finder.mbm-group.se) and SahamYar).
       This policy explains what data we handle and why.</p>
@@ -29,7 +29,8 @@
         <li><strong>Account data</strong> &ndash; when you sign in with Google or e-mail: your name, e-mail address and profile picture, and (if you
         link it) your Telegram ID.</li>
         <li><strong>Content you give an app</strong> &ndash; for example a r&eacute;sum&eacute; or job preferences in Pishe.</li>
-        <li><strong>Technical data</strong> &ndash; IP address, browser type and basic usage statistics (Google Analytics) to keep the sites working
+        <li><strong>Technical data</strong> &ndash; IP address, browser type and basic usage statistics (Google Analytics, and our own
+        visit counter, which stores neither your IP address nor the page you opened) to keep the sites working
         and to see how they are used.</li>
       </ul>
 
@@ -73,5 +74,7 @@
       </div>
     </footer>
       <script src="contact.js"></script>
+    <!-- Our own visit counter (project-hub web_visits): no cookie, no IP address kept. -->
+    <script>if (navigator.sendBeacon) navigator.sendBeacon("https://hub.mbm-group.se/webhooks/visit");</script>
   </body>
 </html>
